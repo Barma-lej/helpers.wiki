@@ -1,6 +1,8 @@
-# Bookmarklet (favelet, favlet) для Google Chrome
+## Bookmarklet (favelet, favlet) для Google Chrome
 
 Чтобы создать букмарклет, создайте новую закладку и вставьте *Имя* в поле *Имя* и *URL* в поле назначения *URL*.
+
+## Навигация
 
 ### Наверх страницы
 
@@ -21,6 +23,8 @@ URL:
 ```javascript
 javascript:dh=document.documentElement.scrollHeight;ch=document.documentElement.clientHeight;if(dh>ch){moveme=dh-ch;window.scrollTo(0,moveme);}
 ```
+
+## Перевод
 
 ### Google перевод (на русский)
 
@@ -56,17 +60,26 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 
     2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Deepl.
 
-### Отправить на Whatsapp
+## Поиск
 
-Имя: `2Whatsapp`
+### Поиск на Yandex
+
+Имя: `Y`
 
 URL:
 
 ```javascript
-javascript:qq=prompt("Введите номер телефона в международном формате без символа +. Например 4917612345678:","");if(qq!=null)(window.open(encodeURI("https://web.whatsapp.com/send?phone="+qq),""));void 0;
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://yandex.ru/search/?lr=178&text="+encodeURIComponent(qq),"");void 0;
 ```
+Как использовать (Два варианта):
 
-## Поиск
+1. Выделить текст для поиска и нажать на Bookmarklet, откроется новая вкладка с поиском выделенного текста.
+2. Нажать на Bookmarklet, откроется диалог с приглашением к вводу текста для поиска.
+
+    2.1. При нажатии на кнопку *OK* откроется новая вкладка с поиском введённого текста.
+
+    2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Yandex.
+
 
 ### Поиск на Aliexpress
 
@@ -86,4 +99,15 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 
     2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Aliexpress.
 
+## Полезные инструменты
+
+### Отправить на Whatsapp
+
+Имя: `2Whatsapp`
+
+URL:
+
+```javascript
+javascript:qq=prompt("Введите номер телефона в международном формате без символа +. Например 4917612345678:","");if(qq!=null)(window.open(encodeURI("https://web.whatsapp.com/send?phone="+qq),""));void 0;
+```
 
