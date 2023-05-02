@@ -29,12 +29,13 @@ javascript:dh=document.documentElement.scrollHeight;ch=document.documentElement.
 URL:
 
 ```javascript
-javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=location.href/*prompt("Sie haben nichts ausgewählt. Geben Sie bitte einen Suchbegriff ein:","")*/;if(qq!=null)(qq.substr(0,4)=="http"?window.open("https://translate.google.de/translate?sl=auto&tl=ru&js=y&prev=_t&hl=ru&ie=UTF-8&u="+encodeURIComponent(qq),""):window.open("https://translate.google.de/?sl=auto&tl=ru&op=translate&hl=ru&text="+encodeURIComponent(qq),""));void 0;
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=location.href/*prompt("Вы ничего не выбрали. Введите текст для перевода и нажмите OK:","")*/;if(qq!=null)(qq.substr(0,4)=="http"?window.open("https://translate.google.de/translate?sl=auto&tl=ru&js=y&prev=_t&hl=ru&ie=UTF-8&u="+encodeURIComponent(qq),""):window.open("https://translate.google.de/?sl=auto&tl=ru&op=translate&hl=ru&text="+encodeURIComponent(qq),""));void 0;
 ```
 
-Как использовать:
+Как использовать (Два варианта):
 
-
+1. Выделить текст для перевода и нажать на Bookmarklet, откроется новая вкладка с переводом выделенного текста.
+2. Нажать на Bookmarklet, откроется новая вкладка с переводом страницы.
 
 ### Deepl перевод (на русский)
 
@@ -43,16 +44,25 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 URL:
 
 ```javascript
-javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Sie haben nichts ausgewählt. Geben Sie bitte einen Suchbegriff ein:","");window.open("https://www.deepl.com/translator#a/ru/"+encodeURIComponent(qq),"");void 0;
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Введите текст для перевода и нажмите OK:","");window.open("https://www.deepl.com/translator#a/ru/"+encodeURIComponent(qq),"");void 0;
 ```
 
-### Send to Whatsapp
+Как использовать (Два варианта):
 
-Имя: `Send to Whatsapp`
+1. Выделить текст для перевода и нажать на Bookmarklet, откроется новая вкладка с переводом выделенного текста.
+2. Нажать на Bookmarklet, откроется диалог с приглашением к вводу текста для перевода.
+
+    2.1. При нажатии на кнопку *OK* откроется новая вкладка с переводом введённого текста.
+
+    2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Deepl.
+
+### Отправить на Whatsapp
+
+Имя: `2 Whatsapp`
 
 URL:
 
 ```javascript
-javascript:qq=prompt("Geben Sie Handynummer in Internationalen Format ohne + Symbol. Zum Beispiel 4917612345678:","");if(qq!=null)(window.open(encodeURI("https://web.whatsapp.com/send?phone="+qq),""));void 0;
+javascript:qq=prompt("Введите номер телефона в международном формате без символа +. Например 4917612345678:","");if(qq!=null)(window.open(encodeURI("https://web.whatsapp.com/send?phone="+qq),""));void 0;
 ```
 
