@@ -1,4 +1,4 @@
-## Bookmarklet (favelet, favlet) для Google Chrome
+# Bookmarklet (favelet, favlet) для Google Chrome
 
 Чтобы создать букмарклет, создайте новую закладку и вставьте *Имя* в поле *Имя* и *URL* в поле назначения *URL*.
 
