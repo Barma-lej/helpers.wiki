@@ -1,10 +1,10 @@
-## Bookmarklet (favelet, favlet) для Google Chrome
+# Bookmarklet (favelet, favlet) для Google Chrome
 
 Чтобы создать букмарклет, создайте новую закладку и вставьте *Имя* в поле *Имя* и *URL* в поле назначения *URL*.
 
-## Навигация
+# Навигация
 
-### Наверх страницы
+## Наверх страницы
 
 Имя: `▲`
 
@@ -14,7 +14,7 @@ URL:
 javascript:window.scrollTo(0,0);
 ```
 
-### Вниз страницы
+## Вниз страницы
 
 Имя: `▼`
 
@@ -24,7 +24,7 @@ URL:
 javascript:dh=document.documentElement.scrollHeight;ch=document.documentElement.clientHeight;if(dh>ch){moveme=dh-ch;window.scrollTo(0,moveme);}
 ```
 
-## Перевод
+# Перевод
 
 ### Google перевод (на русский)
 
