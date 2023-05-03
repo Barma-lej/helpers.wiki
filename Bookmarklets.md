@@ -1,10 +1,17 @@
 ## Bookmarklet (favelet, favlet) для Google Chrome
 
 Чтобы создать букмарклет, создайте новую закладку и вставьте *Имя* в поле *Имя* и *URL* в поле назначения *URL*.
+Или просто перетащите ссылку не панель закладок
 
 ## Навигация
 
 ### Наверх страницы
+
+<a href="javascript:dh=document.documentElement.scrollHeight;ch=document.documentElement.clientHeight;if(dh>ch){moveme=dh-ch;window.scrollTo(0,moveme);}">▲sdfas</a>
+
+[▲](javascript:javascript:window.scrollTo(0,0);)
+
+[▲](javascript:window.scrollTo(0,0);)
 
 Имя: `▲`
 
