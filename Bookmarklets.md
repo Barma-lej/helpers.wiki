@@ -147,3 +147,20 @@ URL:
 javascript:qq=prompt("Введите номер телефона в международном формате без символа +. Например 4917612345678:","");if(qq!=null)(window.open(encodeURI("https://web.whatsapp.com/send?phone="+qq),""));void 0;
 ```
 
+## Media
+
+### Скачивание 
+
+Имя: `SaveFrom`
+
+URL:
+
+```javascript
+javascript:window.open(encodeURI(window.location.toString().replace('yout','ssyout')));void 0;
+```
+
+
+
+
+javascript:(function(){var s=document.createElement('script');s.src='https://savefrom.net/js/script.php?rnd%27+(new Date()).getTime()+Math.random();document.body.appendChild(s);})()
+
