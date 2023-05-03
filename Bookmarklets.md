@@ -1,10 +1,10 @@
-# Bookmarklet (favelet, favlet) для Google Chrome
+## Bookmarklet (favelet, favlet) для Google Chrome
 
 Чтобы создать букмарклет, создайте новую закладку и вставьте *Имя* в поле *Имя* и *URL* в поле назначения *URL*.
 
-# Навигация
+## Навигация
 
-## Наверх страницы
+### Наверх страницы
 
 Имя: `▲`
 
@@ -14,7 +14,7 @@ URL:
 javascript:window.scrollTo(0,0);
 ```
 
-## Вниз страницы
+### Вниз страницы
 
 Имя: `▼`
 
@@ -24,7 +24,7 @@ URL:
 javascript:dh=document.documentElement.scrollHeight;ch=document.documentElement.clientHeight;if(dh>ch){moveme=dh-ch;window.scrollTo(0,moveme);}
 ```
 
-# Перевод
+## Перевод
 
 ### Google перевод (на русский)
 
@@ -98,6 +98,42 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
     2.1. При нажатии на кнопку *OK* откроется новая вкладка с поиском введённого текста.
 
     2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Aliexpress.
+
+### Поиск на Idealo.de
+
+Имя: `Idealo`
+
+URL:
+
+```javascript
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q="+encodeURIComponent(qq),"");void 0;
+```
+Как использовать (Два варианта):
+
+1. Выделить текст для поиска и нажать на Bookmarklet, откроется новая вкладка с поиском выделенного текста.
+2. Нажать на Bookmarklet, откроется диалог с приглашением к вводу текста для поиска.
+
+    2.1. При нажатии на кнопку *OK* откроется новая вкладка с поиском введённого текста.
+
+    2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Idealo.
+
+### Поиск на Amazon.de
+
+Имя: `Amazon`
+
+URL:
+
+```javascript
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://www.amazon.de/s?field-keywords="+encodeURIComponent(qq),"");void 0;
+```
+Как использовать (Два варианта):
+
+1. Выделить текст для поиска и нажать на Bookmarklet, откроется новая вкладка с поиском выделенного текста.
+2. Нажать на Bookmarklet, откроется диалог с приглашением к вводу текста для поиска.
+
+    2.1. При нажатии на кнопку *OK* откроется новая вкладка с поиском введённого текста.
+
+    2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Amazon.
 
 ## Полезные инструменты
 
