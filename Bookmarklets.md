@@ -7,9 +7,13 @@
 
 ### Наверх страницы
 
-<a href="javascript:dh=document.documentElement.scrollHeight;ch=document.documentElement.clientHeight;if(dh>ch){moveme=dh-ch;window.scrollTo(0,moveme);}">▲sdfas</a>
 
-[▲](javascript:javascript:window.scrollTo(0,0);)
+[Hello World!][1]
+[1]:javascript:alert('Hello World')
+
+
+
+<a href="javascript:dh=document.documentElement.scrollHeight;ch=document.documentElement.clientHeight;if(dh>ch){moveme=dh-ch;window.scrollTo(0,moveme);}">▲sdfas</a>
 
 [▲](javascript:window.scrollTo(0,0);)
 
@@ -40,7 +44,7 @@ javascript:dh=document.documentElement.scrollHeight;ch=document.documentElement.
 URL:
 
 ```javascript
-javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=location.href/*prompt("Вы ничего не выбрали. Введите текст для перевода и нажмите OK:","")*/;if(qq!=null)(qq.substr(0,4)=="http"?window.open("https://translate.google.de/translate?sl=auto&tl=ru&js=y&prev=_t&hl=ru&ie=UTF-8&u="+encodeURIComponent(qq),""):window.open("https://translate.google.de/?sl=auto&tl=ru&op=translate&hl=ru&text="+encodeURIComponent(qq),""));void 0;
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=location.href/*prompt("Вы ничего не выбрали. Введите текст для перевода и нажмите OK:","")*/;if(qq!=null)(qq.substr(0,4)=="http"?window.open("https://translate.google.de/translate?sl=auto&tl=ru&js=y&prev=_t&hl=ru&ie=UTF-8&u="+encodeURIComponent(qq),""):window.open("https://translate.google.de/?sl=auto&tl=ru&op=translate&hl=ru&text="+encodeURIComponent(qq),""));void(0);
 ```
 
 Как использовать (Два варианта):
@@ -55,7 +59,7 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 URL:
 
 ```javascript
-javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Введите текст для перевода и нажмите OK:","");window.open("https://www.deepl.com/translator#a/ru/"+encodeURIComponent(qq),"");void 0;
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Введите текст для перевода и нажмите OK:","");window.open("https://www.deepl.com/translator#a/ru/"+encodeURIComponent(qq),"");void(0);
 ```
 
 Как использовать (Два варианта):
@@ -76,7 +80,7 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 URL:
 
 ```javascript
-javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://yandex.ru/search/?lr=178&text="+encodeURIComponent(qq),"");void 0;
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://yandex.ru/search/?lr=178&text="+encodeURIComponent(qq),"");void(0);
 ```
 Как использовать (Два варианта):
 
@@ -95,7 +99,7 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 URL:
 
 ```javascript
-javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://www.aliexpress.com/af/"+encodeURIComponent(qq)+".html","");void 0;
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://www.aliexpress.com/af/"+encodeURIComponent(qq)+".html","");void(0);
 ```
 Как использовать (Два варианта):
 
@@ -113,7 +117,7 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 URL:
 
 ```javascript
-javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q="+encodeURIComponent(qq),"");void 0;
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q="+encodeURIComponent(qq),"");void(0);
 ```
 Как использовать (Два варианта):
 
@@ -131,7 +135,7 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 URL:
 
 ```javascript
-javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://www.amazon.de/s?field-keywords="+encodeURIComponent(qq),"");void 0;
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://www.amazon.de/s?field-keywords="+encodeURIComponent(qq),"");void(0);
 ```
 Как использовать (Два варианта):
 
@@ -151,7 +155,7 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 URL:
 
 ```javascript
-javascript:qq=prompt("Введите номер телефона в международном формате без символа +. Например 4917612345678:","");if(qq!=null)(window.open(encodeURI("https://web.whatsapp.com/send?phone="+qq),""));void 0;
+javascript:qq=prompt("Введите номер телефона в международном формате без символа +. Например 4917612345678:","");if(qq!=null)(window.open(encodeURI("https://web.whatsapp.com/send?phone="+qq),""));void(0);
 ```
 
 ## Media
@@ -163,7 +167,7 @@ javascript:qq=prompt("Введите номер телефона в междун
 URL:
 
 ```javascript
-javascript:window.open(encodeURI(window.location.toString().replace('yout','ssyout')));void 0;
+javascript:window.open(encodeURI(window.location.toString().replace('yout','ssyout')));void(0);
 ```
 
 
