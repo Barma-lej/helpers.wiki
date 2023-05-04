@@ -1,21 +1,11 @@
 ## Bookmarklet (favelet, favlet) для Google Chrome
 
 Чтобы создать букмарклет, создайте новую закладку и вставьте *Имя* в поле *Имя* и *URL* в поле назначения *URL*.
-Или просто перетащите ссылку не панель закладок
+<!-- Или просто перетащите ссылку не панель закладок -->
 
 ## Навигация
 
 ### Наверх страницы
-
-
-[Hello World!][1]
-[1]:javascript:alert('Hello World')
-
-
-
-<a href="javascript:dh=document.documentElement.scrollHeight;ch=document.documentElement.clientHeight;if(dh>ch){moveme=dh-ch;window.scrollTo(0,moveme);}">▲sdfas</a>
-
-[▲](javascript:window.scrollTo(0,0);)
 
 Имя: `▲`
 
@@ -46,6 +36,10 @@ URL:
 ```javascript
 javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=location.href/*prompt("Вы ничего не выбрали. Введите текст для перевода и нажмите OK:","")*/;if(qq!=null)(qq.substr(0,4)=="http"?window.open("https://translate.google.de/translate?sl=auto&tl=ru&js=y&prev=_t&hl=ru&ie=UTF-8&u="+encodeURIComponent(qq),""):window.open("https://translate.google.de/?sl=auto&tl=ru&op=translate&hl=ru&text="+encodeURIComponent(qq),""));void(0);
 ```
+
+
+javascript:var t=((window.getSelection&&window.getSelection())||(document.getSelection&&document.getSelection())||(document.selection&&document.selection.createRange&&document.selection.createRange().text));var e=(document.charset||document.characterSet);if(t!=''){location.href='http://translate.google.com/?text=%27+t+%27&hl=de&langpair=auto%7Cde&tbb=1&ie=%27+e;%7Delse%7Blocation.href%3D%27http://translate.google.com/translate?u%3D%27+encodeURIComponent(location.href)+%27&hl=de&langpair=auto%7Cde&tbb=1&ie=%27+e;%7D;&_x_tr_sl=auto&_x_tr_tl=de&_x_tr_hl=de
+
 
 Как использовать (Два варианта):
 
