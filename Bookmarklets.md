@@ -140,6 +140,27 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 
     2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Amazon.
 
+### Поиск на Youtube
+
+Имя: `You`
+
+URL:
+
+```javascript
+javascript:qq=""+(window.getSelection?window.getSelection():document.getSelection?document.getSelection():document.selection.createRange().text);if(!qq)qq=prompt("Вы ничего не выбрали. Пожалуйста введите текст для поиска:","");window.open("https://www.youtube.com/results?search_query="+encodeURIComponent(qq),"");void(0);
+```
+Как использовать (Два варианта):
+
+1. Выделить текст для поиска и нажать на Bookmarklet, откроется новая вкладка с поиском выделенного текста.
+2. Нажать на Bookmarklet, откроется диалог с приглашением к вводу текста для поиска.
+
+    2.1. При нажатии на кнопку *OK* откроется новая вкладка с поиском введённого текста.
+
+    2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Yandex.
+
+
+
+
 ## Полезные инструменты
 
 ### Отправить на Whatsapp
