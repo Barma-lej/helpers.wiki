@@ -142,6 +142,16 @@ Datacenter -> Storage -> Add
 * Directory - /mnt/root
 
 ### [Useful сommands](https://dannyda.com/2020/05/10/how-to-delete-remove-local-lvm-from-proxmox-ve-pve-and-some-lvm-basics-commands/)
+
+#### Unlock locked virtual machine
+
+`rm -f /var/lock/qemu-server/lock-101.conf`
+
+`qm unlock 100`
+
+`qm stop 100`
+
+
 Disks info
 ```
 lsblk
