@@ -1,6 +1,6 @@
-# Install on NUC
+# Installation
 
-## Installation
+## Install on NUC
 
 Download:
 * [Proxmox](https://www.proxmox.com/en/downloads)
