@@ -19,14 +19,14 @@ Create bootable USB-Stick with rufus, **choose DD as a write method**
 
 ## Configuration
 
-### Remove 
+### Remove enterprise subscription
 
 ```
 rm -f /etc/apt/sources.list.d/pve-enterprise.list
 echo "deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription" > /etc/apt/sources.list.d/pve-no-subscription.list
 ```
 
-### Update and mc install
+### Update and install mc
 
 ```
 apt update && apt full-upgrade -y && apt install mc -y
@@ -141,7 +141,7 @@ Datacenter -> Storage -> Add
 * ID - hdd-root
 * Directory - /mnt/root
 
-### [Helpfully commands](https://dannyda.com/2020/05/10/how-to-delete-remove-local-lvm-from-proxmox-ve-pve-and-some-lvm-basics-commands/)
+### [Useful сommands](https://dannyda.com/2020/05/10/how-to-delete-remove-local-lvm-from-proxmox-ve-pve-and-some-lvm-basics-commands/)
 Disks info
 ```
 lsblk
