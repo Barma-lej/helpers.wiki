@@ -84,6 +84,7 @@ The partition table has been altered.
 Calling ioctl() to re-read partition table.
 Syncing disks.
 ```
+
 #### Add a HDD disk to proxmox
 
 ```
@@ -136,7 +137,9 @@ Mount logical volume
 ```
 mount -a
 ```
+
 ##### Create a Directory Storage
+
 Datacenter -> Storage -> Add
 * ID - hdd-root
 * Directory - /mnt/root
