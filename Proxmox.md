@@ -1,6 +1,4 @@
-# Installation
-
-## Install on NUC
+# Install on NUC
 
 Download:
 * [Proxmox](https://www.proxmox.com/en/downloads)
@@ -8,7 +6,7 @@ Download:
 
 Create bootable USB-Stick with rufus, **choose DD as a write method**
 
-### Partitions after installation
+## Partitions after installation
 
 |     Device     |  Start  |    End    |  Sectors  |  Size  |       Type       |
 |:--------------:|:-------:|:---------:|:---------:|:------:|:----------------:|
