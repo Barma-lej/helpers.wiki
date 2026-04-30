@@ -9,4 +9,39 @@
 ## Решение 1: Ярлык с параметром (быстро)
 
 1. Положите ярлык в `C:\Users\Public\Desktop` (виден всем пользователям сервера).
-2. В поле **Объект** ярлыка укажите:
+2. В поле **Объект** ярлыка укажите: `"C:\Program Files\Google\Chrome\Application\chrome.exe" --restore-last-session`
+
+## Решение 2: Принудительная установка расширений через ADMX (надёжно)
+
+### Шаг 1: Установка ADMX-шаблонов Chrome
+
+1. Скачайте [Google Chrome Enterprise Bundle](https://chromeenterprise.google/browser/download/).
+2. Из архива скопируйте:
+- `chrome.admx` → `C:\Windows\PolicyDefinitions\`
+- `chrome.adml` (папка `ru`) → `C:\Windows\PolicyDefinitions\ru-RU\`
+
+### Шаг 2: Настройка политики расширений
+
+1. Откройте `gpedit.msc`.
+2. Перейдите:
+`Конфигурация компьютера` → `Административные шаблоны` → `Google` → `Google Chrome` → `Расширения`
+3. Включите **«Настроить список принудительно устанавливаемых приложений и расширений»**.
+4. Нажмите **«Показать»** и добавьте строки:
+
+| Расширение | Значение |
+|---|---|
+| Session Buddy | `edacconmaakjimmfgnblocblbcdcpbko;https://clients2.google.com/service/update2/crx` |
+| AdGuard | `bgnkhfasdofdlvkbfnhfaajkfjagfmlm;https://clients2.google.com/service/update2/crx` |
+
+5. Примените: `gpupdate /force`
+
+### Шаг 3: Включить восстановление сессии через политику
+
+В том же `gpedit.msc`:
+`Google Chrome` → `Запуск, домашняя страница и страница быстрого доступа` → **«Действие при запуске»** → `Включено` → **«Восстановить последние открытые страницы»**
+
+## Примечания
+
+- Расширения из политики **нельзя удалить** — у пользователей кнопка "Удалить" неактивна.
+- Если расширение уже стояло вручную — настройки сохранятся, просто заблокируется его удаление.
+- ID любого расширения можно найти в URL страницы Chrome Web Store: `...webstore/detail/название/**ID**`
