@@ -1,5 +1,8 @@
 ## 🗂 Шпаргалки
 
+### Proxmox
+- [[Установка на NUC|Proxmox‐Install-on-NUC]]
+
 ### 🔧 Tools
 - [[Bookmarklets|Tools‐Bookmarklets]]
 
