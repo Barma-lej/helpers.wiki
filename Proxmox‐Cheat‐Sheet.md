@@ -19,9 +19,9 @@
 ## Unblock VM
 
 ```bash
-rm -f /var/lock/qemu-server/lock-101.conf
-qm unlock 100
-qm stop 100
+rm -f /var/lock/qemu-server/lock-<VID>.conf
+qm unlock <VID>
+qm stop <VID>
 
 # Принудительно завершить процесс ВМ
 ps aux | grep "/usr/bin/kvm -id <VID>"
