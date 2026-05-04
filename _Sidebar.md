@@ -1,6 +1,6 @@
 ## 🗂 Шпаргалки
 
-### Proxmox
+### 🛖 Proxmox
 - [[Установка на NUC|Proxmox‐Install-on-NUC]]
 
 ### 🔧 Tools
