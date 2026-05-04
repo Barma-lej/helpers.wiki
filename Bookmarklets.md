@@ -163,6 +163,16 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 
 ## Полезные инструменты
 
+### Отправить на Telegram
+
+Имя: `2Telegram`
+
+URL:
+
+```javascript
+[javascript:q = prompt("Geben Sie Handynummer in Internationalen Format ohne + Symbol. Zum Beispiel 4917612345678:", "49"); if (q!=null) ( window.open(encodeURI("https://web.whatsapp.com/send?phone=" + q), "")); void 0;](javascript:q = prompt("Geben Sie Handynummer in Internationalen Format mit + Symbol. Zum Beispiel +4917612345678:", "+49"); if (q!=null) ( window.open(encodeURI("https://t.me/" + q), "")); void 0;)
+```
+
 ### Отправить на Whatsapp
 
 Имя: `2Whatsapp`
@@ -170,7 +180,7 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 URL:
 
 ```javascript
-javascript:qq=prompt("Введите номер телефона в международном формате без символа +. Например 4917612345678:","");if(qq!=null)(window.open(encodeURI("https://web.whatsapp.com/send?phone="+qq),""));void(0);
+javascript:q = prompt("Geben Sie Handynummer in Internationalen Format ohne + Symbol. Zum Beispiel 4917612345678:", "49"); if (q!=null) ( window.open(encodeURI("https://web.whatsapp.com/send?phone=" + q), "")); void 0;
 ```
 
 ## Media
