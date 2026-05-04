@@ -1,11 +1,14 @@
-## Bookmarklet (favelet, favlet) для Google Chrome
+# Bookmarklets
 
-Чтобы создать букмарклет, создайте новую закладку и вставьте *Имя* в поле *Имя* и *URL* в поле назначения *URL*.
+> Bookmarklets — небольшие JavaScript-программы в виде закладок браузера.
+> Совместимы с Chrome, Firefox, Edge и другими браузерами.
+
+**Как создать:** добавьте новую закладку, вставьте текст из поля **Name** в название, а текст из поля **URL** — в адрес закладки.
 <!-- Или просто перетащите ссылку не панель закладок -->
 
 ## Навигация
 
-### Наверх страницы
+### На верх страницы
 
 Имя: `▲`
 
@@ -15,7 +18,7 @@ URL:
 javascript:window.scrollTo(0,0);
 ```
 
-### Вниз страницы
+### В низ страницы
 
 Имя: `▼`
 
@@ -158,10 +161,7 @@ javascript:qq=""+(window.getSelection?window.getSelection():document.getSelectio
 
     2.2. При нажатии на кнопку *Отмена* откроется новая вкладка Yandex.
 
-
-
-
-## Полезные инструменты
+## Messaging
 
 ### Отправить на Telegram
 
@@ -194,9 +194,6 @@ URL:
 ```javascript
 javascript:window.open(encodeURI(window.location.toString().replace('yout','ssyout')));void(0);
 ```
-
-
-
 
 javascript:(function(){var s=document.createElement('script');s.src='https://savefrom.net/js/script.php?rnd%27+(new Date()).getTime()+Math.random();document.body.appendChild(s);})()
 
