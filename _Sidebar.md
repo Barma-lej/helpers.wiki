@@ -1,7 +1,7 @@
 ## 🗂 Шпаргалки
 
 ### 🔧 Tools
-- [[Bookmarklets|ToolsBookmarklets]]
+- [[Bookmarklets|Tools‐Bookmarklets]]
 
 ### 🖥 Windows Server
 - [[RDS: Тайм-аут сессий|Windows‐Server‐RDS‐Session‐Timeout]]
