@@ -2,8 +2,10 @@
 
 ### Home Assistant
 - [[Nginx Proxy Manager: Ошибка обновления сертификатов|Home-Assistant-‐-Nginx-Proxy-Manager-ошибка-обновления-сертификатов]]
+- [[Nginx Proxy Manager: Ошибка обновления сертификатов|Home-Assistant-Nginx-Proxy-Manager-ошибка-обновления-сертификатов]]
 
 ### 🖼️ Immich
+- [[Установка и настройка на Debian|Immich-Установка-и-настройка-на-Debian]]
 - [[Установка и настройка на Debian|Immich-Установка-и-настройка-на-Debian]]
 
 ### 🛖 Proxmox
