@@ -1,5 +1,9 @@
 ## 🗂 Шпаргалки
 
+### 🖼️ Immich
+- [[Immich — Установка и настройка на Debian|Immich-—-Установка-и-настройка-на-Debian]]
+
+
 ### 🛖 Proxmox
 - [[Cheat Sheet|Proxmox‐Cheat‐Sheet]]
 - [[Установка на NUC|Proxmox‐Install-on-NUC]]
