@@ -1,8 +1,10 @@
 ## 🗂 Шпаргалки
 
+### Home Assistant
+- [[Nginx Proxy Manager ошибка обновления сертификатов|Home-Assistant-‐-Nginx-Proxy-Manager-ошибка-обновления-сертификатов]]
+
 ### 🖼️ Immich
 - [[Установка и настройка на Debian|Immich-—-Установка-и-настройка-на-Debian]]
-
 
 ### 🛖 Proxmox
 - [[Cheat Sheet|Proxmox‐Cheat‐Sheet]]
