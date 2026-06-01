@@ -1,7 +1,7 @@
 ## 🗂 Шпаргалки
 
 ### Home Assistant
-- [[Nginx Proxy Manager: Ошибка обновления сертификатов|Home-Assistant-‐-Nginx-Proxy-Manager-ошибка-обновления-сертификатов]]
+- [[Nginx Proxy Manager: Ошибка обновления сертификатов|Home-Assistant‐Nginx-Proxy-Manager-Certificate-Update-Error]]
 - [[Nginx Proxy Manager: Ошибка обновления сертификатов|Home-Assistant-Nginx-Proxy-Manager-ошибка-обновления-сертификатов]]
 
 ### 🖼️ Immich
