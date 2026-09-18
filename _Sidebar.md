@@ -15,7 +15,7 @@
 
 ### 🪟 Windows
 - [[Bitlocker: Disable|Windows-Bitlocker-Disable]]
-
+- [[Recovery partition: Перенос в конец диска|Windows‐Recovery‐partition‐moving]]
 
 ### 🖥 Windows Server
 - [[RDS: Тайм-аут сессий|Windows‐Server‐RDS‐Session‐Timeout]]
