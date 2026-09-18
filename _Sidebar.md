@@ -14,7 +14,7 @@
 - [[Bookmarklets|Tools‐Bookmarklets]]
 
 ### 🪟 Windows
-- [[Bitlocker: Disable|Windows-Bitlocker-Disable]]
+- [[Bitlocker: Disable|Windows‐Bitlocker‐Disable]]
 - [[Recovery partition: Перенос в конец диска|Windows‐Recovery‐partition‐moving]]
 
 ### 🖥 Windows Server
