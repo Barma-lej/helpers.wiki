@@ -14,7 +14,7 @@
 - [[Bookmarklets|Tools‐Bookmarklets]]
 
 ### 🪟 Windows
-- [[Bitlocker:-Disable]Windows-Bitlocker:-Disable]
+- [[Bitlocker:-Disable|Windows-Bitlocker:-Disable]]
 
 
 ### 🖥 Windows Server
