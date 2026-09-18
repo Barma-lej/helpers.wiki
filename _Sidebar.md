@@ -13,6 +13,10 @@
 ### 🔧 Tools
 - [[Bookmarklets|Tools‐Bookmarklets]]
 
+### 🪟 Windows
+- [[Bitlocker:-Disable]Windows-Bitlocker:-Disable]
+
+
 ### 🖥 Windows Server
 - [[RDS: Тайм-аут сессий|Windows‐Server‐RDS‐Session‐Timeout]]
 - [[Chrome: Восстановление вкладок и расширения|Windows‐Server‐Chrome‐Session‐Restore]]
